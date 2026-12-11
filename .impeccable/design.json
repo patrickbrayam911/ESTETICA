@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T22:56:16.047Z",
+  "title": "Design System: Áurea",
+  "extensions": {
+    "colorMeta": {
+      "sombra": {
+        "role": "neutral",
+        "displayName": "Sombra",
+        "canonical": "oklch(19.6% 0.024 51)",
+        "tonalRamp": [
+          "#100a06",
+          "#2d241f",
+          "#4e423b",
+          "#71635a",
+          "#95867d",
+          "#b8aba3",
+          "#dacec8",
+          "#f6ece6"
+        ]
+      },
+      "sombra-2": {
+        "role": "neutral",
+        "displayName": "Sombra 2",
+        "canonical": "oklch(23.3% 0.031 45)",
+        "tonalRamp": [
+          "#110906",
+          "#30231e",
+          "#51413a",
+          "#756158",
+          "#99847b",
+          "#bcaaa1",
+          "#ddcdc6",
+          "#f9ebe5"
+        ]
+      },
+      "sombra-3": {
+        "role": "neutral",
+        "displayName": "Sombra 3",
+        "canonical": "oklch(27.2% 0.036 43)",
+        "tonalRamp": [
+          "#120805",
+          "#31231c",
+          "#534038",
+          "#786056",
+          "#9b8379",
+          "#bea9a0",
+          "#e0ccc4",
+          "#fbebe4"
+        ]
+      },
+      "terracota": {
+        "role": "neutral",
+        "displayName": "Terracota",
+        "canonical": "oklch(42.9% 0.097 43)",
+        "tonalRamp": [
+          "#1c0200",
+          "#401907",
+          "#68351f",
+          "#925339",
+          "#b6775d",
+          "#d89f88",
+          "#f6c4b0",
+          "#ffe4d2"
+        ]
+      },
+      "ambar": {
+        "role": "primary",
+        "displayName": "Âmbar",
+        "canonical": "oklch(74.2% 0.138 69)",
+        "tonalRamp": [
+          "#1e0200",
+          "#431900",
+          "#6a3600",
+          "#955400",
+          "#b97920",
+          "#daa15e",
+          "#f8c78f",
+          "#ffe6b6"
+        ]
+      },
+      "ambar-claro": {
+        "role": "primary",
+        "displayName": "Âmbar Claro",
+        "canonical": "oklch(81.5% 0.119 74)",
+        "tonalRamp": [
+          "#1a0400",
+          "#3d1e00",
+          "#633b00",
+          "#8c5a00",
+          "#b07f35",
+          "#d1a56a",
+          "#f0ca97",
+          "#ffe9bd"
+        ]
+      },
+      "luz": {
+        "role": "primary",
+        "displayName": "Luz",
+        "canonical": "oklch(89.7% 0.078 83)",
+        "tonalRamp": [
+          "#140900",
+          "#332401",
+          "#564218",
+          "#7b6231",
+          "#9e8656",
+          "#c1ab82",
+          "#e1cfab",
+          "#fdedce"
+        ]
+      },
+      "texto": {
+        "role": "neutral",
+        "displayName": "Texto",
+        "canonical": "oklch(93.0% 0.029 77)",
+        "tonalRamp": [
+          "#0f0a04",
+          "#2c251b",
+          "#4c4437",
+          "#6f6455",
+          "#928778",
+          "#b6ac9e",
+          "#d8d0c3",
+          "#f5ede3"
+        ]
+      },
+      "texto-2": {
+        "role": "neutral",
+        "displayName": "Texto 2",
+        "canonical": "oklch(77.9% 0.043 70)",
+        "tonalRamp": [
+          "#120902",
+          "#302416",
+          "#514230",
+          "#75624d",
+          "#998670",
+          "#bcab98",
+          "#ddcebe",
+          "#f9ecde"
+        ]
+      },
+      "fecho-tinta": {
+        "role": "neutral",
+        "displayName": "Tinta do Fecho",
+        "canonical": "oklch(33.5% 0.085 39)",
+        "tonalRamp": [
+          "#1b0300",
+          "#3e1b0e",
+          "#653727",
+          "#8e5541",
+          "#b27965",
+          "#d4a08e",
+          "#f3c5b6",
+          "#ffe4d7"
+        ]
+      },
+      "fecho-texto": {
+        "role": "neutral",
+        "displayName": "Texto do Fecho",
+        "canonical": "oklch(31.3% 0.061 46)",
+        "tonalRamp": [
+          "#170601",
+          "#382014",
+          "#5c3c2d",
+          "#835c49",
+          "#a67f6d",
+          "#c9a595",
+          "#e9c9bb",
+          "#ffe8db"
+        ]
+      },
+      "linha": {
+        "role": "neutral",
+        "displayName": "Linha",
+        "canonical": "rgba(246, 217, 162, 0.16)"
+      },
+      "linha-forte": {
+        "role": "neutral",
+        "displayName": "Linha Forte",
+        "canonical": "rgba(246, 217, 162, 0.32)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s."
+      },
+      "headline-fecho": {
+        "displayName": "Headline Fecho",
+        "purpose": "Closing-section h2 on the amber ground."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Evaluation price."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Professional pull quote."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Treatment names; timeline steps at 30px."
+      },
+      "title-strong": {
+        "displayName": "Title Strong",
+        "purpose": "Professional name."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Áurea\" in header and footer."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero paragraph."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chip times, durations, outline buttons."
+      },
+      "label-sm": {
+        "displayName": "Label Small",
+        "purpose": "dt, field labels, legends, contact headings."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Disclosures and fictional-data labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 32px 64px -16px rgba(0, 0, 0, 0.6)",
+        "purpose": "Booking dialog only; the one floating surface."
+      },
+      {
+        "name": "dot-knockout",
+        "value": "0 0 0 6px var(--sombra)",
+        "purpose": "Timeline dots cut the rule; not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "saida",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Single easing for all transitions and entrances."
+      },
+      {
+        "name": "hover-fast",
+        "value": "0.25s",
+        "purpose": "Chips, nav links, treatment name color."
+      },
+      {
+        "name": "hover",
+        "value": "0.3s",
+        "purpose": "Buttons."
+      },
+      {
+        "name": "chevron",
+        "value": "0.35s",
+        "purpose": "Details chevron rotation."
+      },
+      {
+        "name": "dialog-enter",
+        "value": "0.45s",
+        "purpose": "Booking dialog rise-in (16px)."
+      },
+      {
+        "name": "light-enter",
+        "value": "2.4s",
+        "purpose": "Hero cobogó light clip reveal, left to right."
+      },
+      {
+        "name": "sun-drift",
+        "value": "translateX(calc(var(--sol) * -9%))",
+        "purpose": "Cobogó light drifts with scroll progress; static under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ],
+    "backdrop": [
+      {
+        "name": "header",
+        "value": "rgba(30, 18, 11, 0.82) + blur(14px)"
+      },
+      {
+        "name": "mobile-bar",
+        "value": "rgba(30, 18, 11, 0.92) + blur(14px)"
+      },
+      {
+        "name": "dialog-backdrop",
+        "value": "rgba(16, 9, 5, 0.72) + blur(4px)"
+      }
+    ],
+    "focus": {
+      "outline": "2px solid var(--ambar-claro)",
+      "offset": "3px",
+      "onAmber": "var(--sombra)"
+    },
+    "imagery": {
+      "status": "pending",
+      "slots": [
+        "src/assets/luz-helena (4:5, 1600x2000)",
+        "src/assets/luz-sala (3:2, 2400x1600)",
+        "src/assets/luz-detalhe (generated, no slot in main.jsx yet)"
+      ],
+      "source": "Owner generates in Higgsfield; placeholder \"Foto em produção\" renders until present."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The amber action: booking. One per view.",
+      "html": "<button class=\"ds-botao\">Agendar avaliação</button>",
+      "css": ".ds-botao { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border: 0; border-radius: 999px; background: var(--ambar, #e39a3b); color: var(--sombra, #1e120b); font-weight: 600; font-size: 16px; cursor: pointer; transition: background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-botao:hover { background: var(--ambar-claro, #f0b766); } .ds-botao:active { transform: scale(0.98); } .ds-botao:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary pill on the dark ground, used for WhatsApp.",
+      "html": "<a class=\"ds-botao-linha\" href=\"#\">WhatsApp</a>",
+      "css": ".ds-botao-linha { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid rgba(246, 217, 162, 0.32); border-radius: 999px; background: transparent; color: var(--texto, #f3e6d3); font-weight: 600; font-size: 15px; text-decoration: none; transition: border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-botao-linha:hover { border-color: var(--luz, #f6d9a2); background: rgba(246, 217, 162, 0.06); } .ds-botao-linha:active { background: rgba(246, 217, 162, 0.1); } .ds-botao-linha:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Underlined amber text action.",
+      "html": "<button class=\"ds-botao-texto\">Ver todos os horários</button>",
+      "css": ".ds-botao-texto { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); min-height: 44px; padding: 0; border: 0; background: none; color: var(--ambar, #e39a3b); font-weight: 600; font-size: 16px; text-decoration: underline; text-decoration-color: rgba(227, 154, 59, 0.4); text-underline-offset: 5px; cursor: pointer; } .ds-botao-texto:hover { text-decoration-color: var(--ambar, #e39a3b); } .ds-botao-texto:active { opacity: 0.85; } .ds-botao-texto:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Slot Chip",
+      "kind": "chip",
+      "refersTo": "chip-slot",
+      "description": "Open evaluation slot; signature control. Shown with selected and taken states.",
+      "html": "<div class=\"ds-wrap\"><button class=\"ds-chip ds-chip-livre\"><span class=\"ds-chip-dia\">qui 11</span><span class=\"ds-chip-hora\">14:00</span></button><button class=\"ds-chip ds-chip-ativo\" aria-pressed=\"true\">15:00</button><button class=\"ds-chip\" disabled>16:00</button></div>",
+      "css": ".ds-wrap { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px; background: var(--sombra, #1e120b); } .ds-chip { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid rgba(246, 217, 162, 0.32); border-radius: 999px; background: transparent; color: var(--texto, #f3e6d3); font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-chip-livre { border-color: rgba(227, 154, 59, 0.55); } .ds-chip-dia { color: var(--texto-2, #c9b39a); } .ds-chip-hora { font-weight: 600; } .ds-chip-livre:hover { background: var(--ambar, #e39a3b); color: var(--sombra, #1e120b); } .ds-chip-livre:hover .ds-chip-dia { color: var(--sombra, #1e120b); } .ds-chip:active:not(:disabled) { transform: scale(0.98); } .ds-chip:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; } .ds-chip-ativo { background: var(--ambar, #e39a3b); border-color: var(--ambar, #e39a3b); color: var(--sombra, #1e120b); font-weight: 600; } .ds-chip:disabled { opacity: 0.38; text-decoration: line-through; cursor: not-allowed; }"
+    },
+    {
+      "name": "Service Select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Form select inside the booking dialog.",
+      "html": "<label class=\"ds-campo\"><span>O que você quer agendar</span><select class=\"ds-select\"><option>Avaliação Estética Individual · 40 min</option></select></label>",
+      "css": ".ds-campo { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); display: grid; gap: 8px; padding: 16px; background: var(--sombra-2, #2a1911); } .ds-campo span { font-size: 14px; font-weight: 600; color: var(--texto-2, #c9b39a); } .ds-select { min-height: 48px; padding: 0 14px; border: 1px solid rgba(246, 217, 162, 0.32); border-radius: 12px; background: var(--sombra, #1e120b); color: var(--texto, #f3e6d3); font: inherit; font-size: 16px; } .ds-select:hover { border-color: var(--luz, #f6d9a2); } .ds-select:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; } .ds-select:active { border-color: var(--ambar, #e39a3b); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Sticky translucent header with amber wordmark.",
+      "html": "<header class=\"ds-topo\"><a class=\"ds-marca\" href=\"#\">Áurea</a><nav class=\"ds-nav\"><a href=\"#\">A avaliação</a><a href=\"#\">Quem cuida</a><a href=\"#\">Tratamentos</a></nav></header>",
+      "css": ".ds-topo { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); display: flex; align-items: center; gap: 32px; min-height: 72px; padding: 0 24px; background: rgba(30, 18, 11, 0.82); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(246, 217, 162, 0.16); } .ds-marca { font-family: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif; font-weight: 600; font-size: 30px; letter-spacing: -0.03em; color: var(--ambar, #e39a3b); text-decoration: none; } .ds-nav { display: flex; gap: 28px; margin-left: auto; font-size: 15px; } .ds-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--texto-2, #c9b39a); text-decoration: none; transition: color 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav a:hover { color: var(--texto, #f3e6d3); } .ds-nav a:active { color: var(--luz, #f6d9a2); } .ds-nav a:focus-visible, .ds-marca:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Treatment Row",
+      "kind": "card",
+      "refersTo": "",
+      "description": "Hairline-divided details row; lists replace cards.",
+      "html": "<details class=\"ds-trat\"><summary><span class=\"ds-trat-nome\">Limpeza Facial Botânica</span><span class=\"ds-trat-dur\">60 min</span><svg class=\"ds-seta\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg></summary><p>Descrição do tratamento.</p></details>",
+      "css": ".ds-trat { font-family: var(--corpo, 'Hanken Grotesk', system-ui, sans-serif); border-top: 1px solid rgba(246, 217, 162, 0.32); border-bottom: 1px solid rgba(246, 217, 162, 0.32); background: var(--sombra, #1e120b); color: var(--texto, #f3e6d3); padding: 0 16px; } .ds-trat summary { list-style: none; display: grid; grid-template-columns: 1fr auto 28px; align-items: center; gap: 32px; padding: 28px 0; cursor: pointer; } .ds-trat summary::-webkit-details-marker { display: none; } .ds-trat-nome { font-family: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif; font-size: 32px; font-weight: 300; letter-spacing: -0.025em; line-height: 1.1; transition: color 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-trat summary:hover .ds-trat-nome { color: var(--luz, #f6d9a2); } .ds-trat summary:focus-visible { outline: 2px solid var(--ambar-claro, #f0b766); outline-offset: 3px; } .ds-trat summary:active .ds-trat-nome { color: var(--ambar-claro, #f0b766); } .ds-trat-dur { font-weight: 600; color: var(--ambar, #e39a3b); font-variant-numeric: tabular-nums; } .ds-seta { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-trat[open] .ds-seta { transform: rotate(180deg); } .ds-trat p { margin: 0 0 36px; color: var(--texto, #f3e6d3); }"
+    },
+    {
+      "name": "Cobogó Light",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature light: amber radial gradient masked through breeze-block holes. Intentional; accepted exception to the radial-halo detector.",
+      "html": "<div class=\"ds-cena\"><div class=\"ds-luz\"></div><h1>Sua beleza, <strong>no seu tempo.</strong></h1></div>",
+      "css": ".ds-cena { position: relative; overflow: hidden; isolation: isolate; min-height: 320px; padding: 48px 32px; background: linear-gradient(200deg, #3a1f13 0%, var(--sombra, #1e120b) 55%); color: var(--texto, #f3e6d3); } .ds-cena h1 { font-family: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif; font-weight: 300; font-size: 56px; line-height: 0.95; letter-spacing: -0.04em; max-width: 9.5ch; margin: 0; } .ds-cena h1 strong { display: block; font-weight: 600; color: var(--ambar, #e39a3b); } .ds-luz { position: absolute; z-index: -1; top: -8%; right: -14%; width: 92%; height: 116%; pointer-events: none; background: radial-gradient(ellipse 55% 60% at 50% 45%, rgba(240, 183, 102, 0.75), rgba(227, 154, 59, 0.28) 55%, transparent 78%); -webkit-mask-image: radial-gradient(ellipse, #000 0 30%, rgba(0, 0, 0, 0.45) 40%, transparent 52%); mask-image: radial-gradient(ellipse, #000 0 30%, rgba(0, 0, 0, 0.45) 40%, transparent 52%); -webkit-mask-size: 64px 104px; mask-size: 64px 104px; filter: blur(2.4px); transform: skewX(-20deg) rotate(-8deg); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Luz das Cinco",
+    "overview": "Áurea is a room in São Paulo at five in the afternoon: the ground is a dark, warm umber, and the only color in it is amber sunlight falling through a cobogó. Everything on the page either sits in that shade or is touched by that light. The amber is the light, and because it is the light, it is also what you act on: the primary button, the open time slots, the one phrase in each headline that matters.\n\nThe world is quiet and unhurried, matching the clinic's \"no seu tempo.\" Type is large and light, with a single heavy amber phrase against it. Structure comes from warm hairlines and open space, never from boxes. The page darkens toward its middle and then closes in full light: the last section inverts to an amber ground, as if the sun finally reached the room.\n\nIt deliberately rejects the cream-and-serif spa template it replaced: no beige ground, no italic serif display, no eyebrow labels over every section, no grid of numbered treatment cards, no vanity metric row.",
+    "keyCharacteristics": [
+      "Dark umber ground, amber as the single accent, warm off-white text.",
+      "Cobogó light (a skewed breeze-block grid of light patches) as the one signature, drifting slowly with scroll.",
+      "Light-weight Bricolage Grotesque display against a semibold amber phrase.",
+      "Hairline rules and lists instead of cards.",
+      "Pill-shaped slot chips that make availability feel real and tappable.",
+      "A closing section in full amber light."
+    ],
+    "rules": [
+      {
+        "name": "The Only Light Rule",
+        "body": "Amber is the only hue on the page, and it always means light, action, or availability. If something is amber, it is the primary action, an open slot, a duration or time, or the one phrase that carries the headline. Nothing decorative gets a second hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Full Light Rule",
+        "body": "The closing section inverts to an amber gradient (#f0b766 to #e39a3b to #d98a2c) with Sombra as text. It is done by re-scoping the same tokens (`--linha-forte`, `--texto-2`) inside `.fecho`, not by introducing a new palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Against Heavy Rule",
+        "body": "Every display and headline is set at weight 300; the phrase that carries the meaning is wrapped in `<strong>` and set at 600 in Âmbar (Tinta do Fecho on the amber ground). One heavy phrase per heading, never more. No italics.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Time Rule",
+        "body": "Every time, duration, price and hour uses tabular numerals so slot chips and schedules align.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Structure is drawn with warm 1px hairlines (Linha, Linha Forte) and space. Treatments, FAQ, timeline and testimonials are lists divided by rules, never cards with backgrounds or borders on four sides.",
+        "section": "layout"
+      },
+      {
+        "name": "The Cobogó Rule",
+        "body": "The only luminous effect is the cobogó light: an amber radial gradient (rgba(240, 183, 102, 0.75) to rgba(227, 154, 59, 0.28) to transparent) masked through a repeating breeze-block grid of elliptical holes (mask tile 64px by 104px), blurred 2.4px, skewed -20deg and rotated -8deg like slanting sun. It lives in two places: behind the hero headline (fading to Sombra under the text so the headline stays legible) and in the closing section (a paler rgba(255, 240, 205, 0.85) version). This is intentional and accepted: a detector will flag it as a radial halo, but it is the world's signature light, not a decorative glow. A plain radial glow behind a card, button or heading is not this device and does not belong here.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Moving Sun Rule",
+        "body": "The cobogó light drifts with scroll (`--sol`, 0 to 1, translating up to -9%) and enters the hero with a 2.4s left-to-right clip reveal. Under `prefers-reduced-motion` it is static and transitions collapse to 0.01ms.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Âmbar (#e39a3b) as the only accent, reserved for light, primary action, open slots, and times.",
+      "**Do** set headings at weight 300 with one `<strong>` phrase at 600 in Âmbar.",
+      "**Do** divide content with Linha (0.16) and Linha Forte (0.32) hairlines and open space.",
+      "**Do** make every interactive control a pill (999px) with a touch target of at least 44px (48px for primary buttons and selects).",
+      "**Do** use the cobogó light only in the hero and the closing section, and keep it static under reduced motion.",
+      "**Do** use tabular numerals for every time, duration and price.",
+      "**Do** keep simulated booking and fictional data visibly labeled in Note text."
+    ],
+    "donts": [
+      "**Don't** introduce a cream or beige ground, an italic or serif display face, or a second accent hue.",
+      "**Don't** add eyebrow or kicker labels above headings.",
+      "**Don't** build sections from cards; treatments stay a list.",
+      "**Don't** put a plain radial glow behind cards, buttons or text; the only radial light is the masked cobogó.",
+      "**Don't** add shadows to anything but the booking dialog.",
+      "**Don't** put text inside photos or ship AI images with garbled lettering.",
+      "**Don't** show vanity metrics or pressure copy; time slots and price are the proof."
+    ]
+  }
+}
