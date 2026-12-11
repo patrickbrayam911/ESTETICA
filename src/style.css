@@ -518,15 +518,26 @@ p {
   max-width: 32ch;
 }
 
+.avaliacao-fim {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(32px, 6vw, 88px);
+  align-items: end;
+}
+
+.foto-detalhe {
+  aspect-ratio: 5 / 4;
+  object-position: 50% 40%;
+}
+
 .preco {
-  margin-top: 64px;
   padding: 32px 0 0;
   border-top: 1px solid var(--linha);
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
 }
 
 .preco p {
@@ -1182,6 +1193,7 @@ legend {
   }
 
   .secao-cabeca,
+  .avaliacao-fim,
   .quem-cuida,
   .clinica,
   .duvidas,

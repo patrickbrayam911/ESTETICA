@@ -66,8 +66,9 @@ function Luz({ className = '' }) {
   return <div className={`luz ${className}`} aria-hidden="true" />;
 }
 
-function Foto({ nome, alt, largura, altura, className = '', prioridade = false }) {
+function Foto({ nome, alt, largura, altura, sizes, className = '', prioridade = false }) {
   const src = foto(nome);
+  const pequena = foto(`${nome}-800`);
   if (!src) {
     return (
       <div className={`foto foto-vazia ${className}`} style={{ aspectRatio: `${largura} / ${altura}` }}>
@@ -79,6 +80,8 @@ function Foto({ nome, alt, largura, altura, className = '', prioridade = false }
     <img
       className={`foto ${className}`}
       src={src}
+      srcSet={pequena ? `${pequena} 800w, ${src} ${largura}w` : undefined}
+      sizes={pequena ? sizes : undefined}
       alt={alt}
       width={largura}
       height={altura}
@@ -344,16 +347,26 @@ function App() {
               </li>
             ))}
           </ol>
-          <div className="preco">
-            <p>
-              <span className="preco-valor">{AVALIACAO.preco}</span>
-              <span className="preco-nota">
-                {AVALIACAO.precoNota}. <span className="amostra">Valor de exemplo.</span>
-              </span>
-            </p>
-            <button className="botao" onClick={() => agendar()}>
-              Agendar avaliação
-            </button>
+          <div className="avaliacao-fim">
+            <Foto
+              nome="detalhe"
+              alt="Mãos da profissional tocando o rosto de uma cliente de olhos fechados durante a análise da pele"
+              largura={1600}
+              altura={2000}
+              sizes="(max-width: 960px) 100vw, 44vw"
+              className="foto-detalhe"
+            />
+            <div className="preco">
+              <p>
+                <span className="preco-valor">{AVALIACAO.preco}</span>
+                <span className="preco-nota">
+                  {AVALIACAO.precoNota}. <span className="amostra">Valor de exemplo.</span>
+                </span>
+              </p>
+              <button className="botao" onClick={() => agendar()}>
+                Agendar avaliação
+              </button>
+            </div>
           </div>
         </section>
 
@@ -363,6 +376,7 @@ function App() {
             alt={`${PROFISSIONAL.nome} na sala de atendimento, sob a luz do fim de tarde`}
             largura={1600}
             altura={2000}
+            sizes="(max-width: 960px) 100vw, 40vw"
             className="foto-retrato"
           />
           <div className="quem-texto">
@@ -426,6 +440,7 @@ function App() {
             alt="Sala de atendimento da Áurea com luz do fim de tarde atravessando um cobogó"
             largura={2400}
             altura={1600}
+            sizes="(max-width: 960px) 100vw, 56vw"
             className="foto-sala"
           />
           <div className="clinica-texto">
