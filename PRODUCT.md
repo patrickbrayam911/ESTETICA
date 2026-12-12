@@ -19,7 +19,7 @@ A one-page landing site that turns a first-time visitor into a booked first eval
 Visitors arrive on mobile from Instagram or Google. In Brazil, booking is expected through WhatsApp. Opening hours: Monday–Friday 09h–19h, Saturday 09h–14h, closed on Sunday.
 
 ## Capabilities and Constraints
-- Vite + React 19, deployed to GitHub Pages (`base: /Projeto-Estetica/`, build output in `docs/`).
+- Vite + React 19, deployed to GitHub Pages (`base: /ESTETICA/`, build output in `docs/`).
 - Booking is a local simulation only: nothing is sent and no reservation is created. This must stay visibly disclosed.
 - Treatments: Limpeza Facial Botânica (60 min), Drenagem & Escultura Manual (75 min), Revitalização & Firmeza Facial (50 min, radiofrequency), Avaliação Estética Individual (40 min).
 

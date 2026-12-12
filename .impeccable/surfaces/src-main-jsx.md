@@ -9,7 +9,7 @@ related_targets: []
 
 Scope: whole one-page landing, replacement visual world (redesign). Mode: Persuade.
 Audience/job: first-time visitor on mobile decides to book the 40-min evaluation. Proof: who treats her, price, safety, real-feeling open slots. Data is fictional and labeled.
-Constraints: Vite + React, GitHub Pages base /Projeto-Estetica/, booking is a local simulation (disclosed). Photos come from the owner's Higgsfield generations (src/assets/luz-*.webp); the page must hold without them.
+Constraints: Vite + React, GitHub Pages base /ESTETICA/, booking is a local simulation (disclosed). Photos come from the owner's Higgsfield generations (src/assets/luz-*.webp); the page must hold without them.
 
 ## Direction contract
 - THESIS: Áurea is late-afternoon light in a São Paulo room: amber sun through a cobogó on a dark, warm ground. It refuses the cream-and-serif spa template.

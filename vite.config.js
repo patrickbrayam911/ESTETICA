@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/Projeto-Estetica/',
+  base: '/ESTETICA/',
   build: {
     outDir: 'docs',
   },

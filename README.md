@@ -7,7 +7,7 @@ O conceito: **a página é uma sala ao fim da tarde**. A luz âmbar atravessa um
 marrom-escuro e vai se deslocando com a rolagem, como o sol baixando. A página termina em plena luz, com
 os horários livres para agendar.
 
-**Ver online:** https://patrickbrayam911.github.io/Projeto-Estetica/
+**Ver online:** https://patrickbrayam911.github.io/ESTETICA/
 
 | Agendamento | Confirmação |
 |---|---|
@@ -71,7 +71,7 @@ produto é) e [`DESIGN.md`](DESIGN.md) (tokens, tipografia e regras visuais).
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173/Projeto-Estetica/
+npm run dev       # http://localhost:5173/ESTETICA/
 npm run build     # build estático em docs/ (é o que o GitHub Pages publica)
 npm run preview   # serve o build
 ```
