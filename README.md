@@ -1,4 +1,4 @@
-# Áurea: landing page com a luz do fim de tarde
+# Áurea — landing page com a luz do fim de tarde
 
 ![Rolagem da página: do hero com a luz do cobogó até o fecho em plena luz âmbar](screenshots/scroll.gif)
 
